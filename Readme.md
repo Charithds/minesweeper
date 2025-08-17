@@ -33,8 +33,8 @@ A console-based Minesweeper game built using Java.
 ## Test Coverage
 
 This project enforces minimum 80% test coverage for both lines and branches using JaCoCo.
-Line Coverage: ≥ 80%
-Branch Coverage: ≥ 80%
+- Line Coverage: ≥ 80%
+- Branch Coverage: ≥ 80%
 
 If coverage falls below these thresholds, the build will fail during the verify phase:
    ```bash
